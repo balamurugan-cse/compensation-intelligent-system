@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Real-Time Chat (Web)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; }
+    #messages { border: 1px solid #ddd; height: 60vh; overflow:auto; padding:8px; white-space:pre-wrap; }
+    #controls { margin-top:8px; display:flex; gap:8px; }
+    input[type=text] { padding:6px; font-size:14px; }
+    button { padding:6px 10px; }
+  </style>
+</head>
+<body>
+  <h2>Real-Time Chat (Web)</h2>
+  <div id="status">Not connected</div>
+  <div id="messages"></div>
+
+  <div id="controls">
+    <input id="name" type="text" placeholder="Your name" />
+    <input id="msg" type="text" placeholder="Type a message" style="flex:1" />
+    <button id="send">Send</button>
+  </div>
+
+  <script>
+    const messages = document.getElementById('messages');
+    const status = document.getElementById('status');
+    const nameInput = document.getElementById('name');
+    const msgInput = document.getElementById('msg');
+    const sendBtn = document.getElementById('send');
+
+    const wsUrl = (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.hostname + ':6789';
+    let ws;
+
+    function append(text){
+      messages.textContent += text + '\n';
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    function connect(){
+      sendBtn.disabled = true;
+      status.textContent = 'Connecting...';
+      ws = new WebSocket(wsUrl);
+      // expose for debugging and for external handlers
+      window.ws = ws;
+      ws.addEventListener('open', ()=>{ status.textContent = 'Connected to ' + wsUrl; append('--- connected ---'); sendBtn.disabled = false; });
+      ws.addEventListener('message', e=> append(e.data));
+      ws.addEventListener('close', ()=>{ status.textContent = 'Disconnected'; sendBtn.disabled = true; });
+      ws.addEventListener('error', ()=>{ status.textContent = 'Error'; sendBtn.disabled = true; });
+    }
+
+    sendBtn.addEventListener('click', ()=>{
+      const n = nameInput.value.trim() || 'WebUser';
+      const m = msgInput.value.trim();
+      if(!m) return;
+      if(!ws || ws.readyState !== WebSocket.OPEN){
+        append('Not connected yet — message not sent');
+        return;
+      }
+      ws.send(`${n}: ${m}`);
+      msgInput.value = '';
+    });
+
+    // Auto-connect when page loads
+    connect();
+  </script>
+</body>
+</html>
