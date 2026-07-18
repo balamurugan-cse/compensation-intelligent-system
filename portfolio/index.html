@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Corner | Premium Landing Page</title>
+  <meta name="description" content="A premium dark minimal food corner landing page with curated food imagery and modern UI." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#top" aria-label="Food Corner home">Food Corner</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#value">Menu</a>
+        <a href="#showcase">Specials</a>
+        <a href="features.html">Story</a>
+        <a href="#newsletter">Order</a>
+      </nav>
+
+      <a class="button button-primary" href="#newsletter">Order Now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-space">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Chef-driven food experience</p>
+          <h1>Fresh <span>food moments</span> served with a premium corner-store attitude.</h1>
+          <p class="lead">
+            Discover handcrafted dishes, warm hospitality, and an ordering flow that feels fast, expressive, and easy to love.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#showcase">See Today's Specials</a>
+            <a class="button button-secondary" href="features.html">View Menu Story</a>
+          </div>
+
+          <div class="hero-points">
+            <span>Open daily</span>
+            <span>Freshly made</span>
+            <span>Pickup & delivery</span>
+          </div>
+
+          <form class="hero-form" action="#newsletter">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" name="email" placeholder="Enter your email for offers" />
+            <button class="button button-primary" type="submit">Reserve Table</button>
+          </form>
+        </div>
+
+        <div class="hero-visual food-visual" aria-label="Food corner showcase">
+          <div class="visual-topbar">
+            <span class="dot-active"></span>
+            <span></span>
+            <span></span>
+            <div class="topbar-copy">Today’s menu drop</div>
+          </div>
+
+          <div class="hero-food-grid">
+            <article class="food-hero-card hero-image-card span-2">
+              <img src="assets/hero-dish.svg" alt="Plated gourmet dish with vibrant ingredients" />
+              <div class="image-overlay">
+                <p class="card-label">Chef special</p>
+                <strong>Truffle burger & herb fries</strong>
+              </div>
+            </article>
+            <article class="food-hero-card mini-stat">
+              <p class="card-label">Pickup</p>
+              <strong>18 min</strong>
+              <span>Average prep time.</span>
+            </article>
+            <article class="food-hero-card mini-stat">
+              <p class="card-label">Rating</p>
+              <strong>4.9</strong>
+              <span>From 2.4k reviews.</span>
+            </article>
+            <article class="food-hero-card spread-card span-2">
+              <img src="assets/pizza-slice.svg" alt="Fresh pizza served on a rustic table" />
+              <div>
+                <p class="card-label">Bestseller</p>
+                <strong>Wood-fired artisan pizza</strong>
+                <span>Balanced with crisp greens and premium ingredients.</span>
+              </div>
+            </article>
+            <article class="food-hero-card stack-card">
+              <p class="card-label">Popular picks</p>
+              <div class="stack-pills">
+                <span>Street bowls</span>
+                <span>Fresh wraps</span>
+                <span>Cold brew</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-section section-space" id="value">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Menu highlights</p>
+          <h2>Three reasons the space feels warm, modern, and worth the visit.</h2>
+        </div>
+
+        <div class="value-grid">
+          <article class="feature-card">
+            <span class="badge">Fresh</span>
+            <h3>Farm-bright ingredients prepared daily.</h3>
+            <p>
+              We use vivid produce, rich textures, and carefully layered flavors to create a menu that feels alive.
+            </p>
+            <div class="feature-meta">01 / Seasonal ingredients</div>
+          </article>
+
+          <article class="feature-card">
+            <span class="badge">Warm</span>
+            <h3>Comforting dishes with a modern presentation.</h3>
+            <p>
+              Every plate balances indulgence and simplicity so the experience feels both cozy and premium.
+            </p>
+            <div class="feature-meta">02 / Signature plating</div>
+          </article>
+
+          <article class="feature-card">
+            <span class="badge">Quick</span>
+            <h3>Ordering flows designed for real hunger moments.</h3>
+            <p>
+              Mobile-first steps, clear CTAs, and concise content help diners move from craving to checkout fast.
+            </p>
+            <div class="feature-meta">03 / Fast checkout</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase section-space" id="showcase">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Interactive specials</p>
+            <h2>Split-screen moments for dishes, flavors, and seasonal offers.</h2>
+          </div>
+          <p>
+            Use the tabbed structure to highlight menu categories, chef stories, and visual tasting notes with a premium editorial feel.
+          </p>
+        </div>
+
+        <div class="tabs-panel">
+          <div class="tabs-nav" role="tablist" aria-label="Showcase tabs">
+            <input type="radio" name="showcase-tabs" id="tab-platform" checked />
+            <label for="tab-platform" role="tab">Signature</label>
+
+            <input type="radio" name="showcase-tabs" id="tab-analytics" />
+            <label for="tab-analytics" role="tab">Combos</label>
+
+            <input type="radio" name="showcase-tabs" id="tab-automation" />
+            <label for="tab-automation" role="tab">Desserts</label>
+
+            <div class="tabs-body">
+              <article class="tab-panel panel-platform" role="tabpanel">
+                <div class="tab-copy">
+                  <p class="eyebrow">Signature dish</p>
+                  <h3>A plated hero built to stop the scroll.</h3>
+                  <p>
+                    Present your most photogenic dish with a dramatic image, crisp hierarchy, and a story that makes the appetite immediate.
+                  </p>
+                  <div class="tab-note">Best for launch campaigns and feature banners.</div>
+                </div>
+                <div class="panel-graphic food-panel">
+                  <img src="assets/hero-dish.svg" alt="Healthy rice bowl with fresh vegetables" />
+                </div>
+              </article>
+
+              <article class="tab-panel panel-analytics" role="tabpanel">
+                <div class="tab-copy">
+                  <p class="eyebrow">Combo favorites</p>
+                  <h3>Shareable meals with built-in value.</h3>
+                  <p>
+                    Showcase pairings, family trays, and customer favorites through a tidy layout that keeps offers readable and compelling.
+                  </p>
+                  <div class="tab-note">Use for bundles, lunch boxes, and family meals.</div>
+                </div>
+                <div class="panel-graphic alt-graphic food-panel">
+                  <img src="assets/combo-brunch.svg" alt="A spread of colorful brunch dishes" />
+                  <div class="food-stats">
+                    <div class="stat-row"><span>Family set</span><strong>4 plates</strong></div>
+                    <div class="stat-row"><span>Value save</span><strong>12%</strong></div>
+                    <div class="stat-row"><span>Popular add-on</span><strong>Cold brew</strong></div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tab-panel panel-automation" role="tabpanel">
+                <div class="tab-copy">
+                  <p class="eyebrow">Dessert finish</p>
+                  <h3>Sweet endings that round out the experience.</h3>
+                  <p>
+                    Highlight desserts and after-dinner treats with a layered visual and strong accent cues that feel indulgent.
+                  </p>
+                  <div class="tab-note">Great for seasonal specials and add-on upsells.</div>
+                </div>
+                <div class="panel-graphic automation-graphic food-panel">
+                  <img src="assets/dessert-cup.svg" alt="Chocolate dessert with berries and cream" />
+                  <div class="automation-card dessert-card">
+                    <span class="pulse"></span>
+                    <strong>Chef’s dessert board</strong>
+                    <p>Rich, bright, and designed for a memorable finish.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section-space" id="newsletter">
+      <div class="container bottom-cta">
+        <div>
+          <p class="eyebrow">Reserve your table</p>
+          <h2>Get weekly menu updates, chef specials, and exclusive dining offers.</h2>
+          <p class="bottom-copy">A simple sign-up block that keeps the conversion path clean, elegant, and easy to act on.</p>
+        </div>
+
+        <form class="newsletter-form" action="#" method="post">
+          <label class="sr-only" for="newsletter-email">Newsletter email</label>
+          <input id="newsletter-email" type="email" name="newsletter-email" placeholder="Email address for offers" />
+          <button class="button button-primary" type="submit">Join Now</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p>© 2026 Food Corner. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

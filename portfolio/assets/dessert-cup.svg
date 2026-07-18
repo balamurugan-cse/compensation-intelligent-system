@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Dessert Cup</title>
+  <desc id="desc">Abstract dessert illustration with berries, cream, and chocolate tones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181e2b" />
+      <stop offset="100%" stop-color="#0d0e12" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <circle cx="200" cy="170" r="160" fill="#3b82f61e" />
+  <circle cx="980" cy="760" r="240" fill="#10b98114" />
+  <path d="M450 280h300l-30 350c-8 88-66 150-120 150H600c-54 0-112-62-120-150l-30-350Z" fill="#f8fafc" />
+  <path d="M470 300h260l-24 280c-6 72-44 120-90 120h-32c-46 0-84-48-90-120l-24-280Z" fill="#7c2d12" />
+  <path d="M520 360c80-56 170-56 250 0-26 50-47 83-77 113-30 30-75 47-98 47s-68-17-98-47c-30-30-51-63-77-113Z" fill="#be123c" />
+  <circle cx="545" cy="397" r="28" fill="#f43f5e" />
+  <circle cx="606" cy="368" r="30" fill="#22c55e" />
+  <circle cx="675" cy="400" r="28" fill="#f97316" />
+  <path d="M510 500c70 40 204 44 270 0-7 43-42 82-82 98-26 10-62 16-53 16s-50-6-76-16c-40-16-75-55-59-98Z" fill="#f8fafc" />
+  <circle cx="600" cy="520" r="28" fill="#f59e0b" />
+  <circle cx="640" cy="560" r="18" fill="#ef4444" />
+  <circle cx="560" cy="555" r="16" fill="#a855f7" />
+  <path d="M510 670c40 24 245 24 270 0 12 48-16 94-76 114-40 13-78 16-114 16-36 0-74-3-114-16-60-20-88-66-76-114Z" fill="#d97706" />
+  <path d="M480 738c56 30 188 30 240 0" fill="none" stroke="#ffffff17" stroke-width="8" stroke-linecap="round" />
+</svg>

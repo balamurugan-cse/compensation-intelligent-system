@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Pizza Slice</title>
+  <desc id="desc">Abstract wood-fired pizza slice illustration with premium toppings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2430" />
+      <stop offset="100%" stop-color="#0d0e12" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#bg)" />
+  <circle cx="950" cy="180" r="190" fill="#3b82f61a" />
+  <circle cx="220" cy="760" r="240" fill="#10b98118" />
+  <path d="M290 690 595 180l315 510Z" fill="#f59e0b" />
+  <path d="M335 655 595 235l260 420Z" fill="#fde68a" />
+  <path d="M355 620 595 280l240 340Z" fill="#f8c56b" />
+  <path d="M595 235 850 690H340Z" fill="none" stroke="#8b5a2b" stroke-width="34" stroke-linejoin="round" />
+  <circle cx="500" cy="420" r="30" fill="#ef4444" />
+  <circle cx="640" cy="450" r="28" fill="#ef4444" />
+  <circle cx="545" cy="540" r="26" fill="#22c55e" />
+  <circle cx="700" cy="575" r="24" fill="#22c55e" />
+  <circle cx="615" cy="335" r="22" fill="#ef4444" />
+  <path d="M430 260c120-40 260-40 370 0" fill="none" stroke="#ffffff12" stroke-width="10" stroke-linecap="round" />
+</svg>

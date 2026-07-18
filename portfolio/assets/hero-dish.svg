@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Hero Dish</title>
+  <desc id="desc">Abstract gourmet plate illustration with warm food tones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2330" />
+      <stop offset="100%" stop-color="#0d0e12" />
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#d7dde6" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)" rx="40" />
+  <circle cx="920" cy="160" r="180" fill="#3b82f61f" />
+  <circle cx="160" cy="760" r="220" fill="#10b98116" />
+  <ellipse cx="600" cy="560" rx="290" ry="240" fill="url(#plate)" />
+  <ellipse cx="600" cy="575" rx="220" ry="170" fill="#f7f1df" />
+  <path d="M445 520c85-100 205-110 335-20-35 85-98 140-180 145-78 5-142-25-155-125Z" fill="#d97706" opacity="0.95" />
+  <path d="M510 465c42-34 98-34 140 0-22 44-44 64-70 64s-48-20-70-64Z" fill="#b45309" />
+  <circle cx="492" cy="494" r="18" fill="#f8d56b" />
+  <circle cx="560" cy="470" r="16" fill="#facc15" />
+  <circle cx="640" cy="476" r="18" fill="#f59e0b" />
+  <circle cx="710" cy="504" r="16" fill="#84cc16" />
+  <path d="M735 430c50 18 70 60 44 110-16 29-49 52-98 69 24-62 32-113 54-179Z" fill="#16a34a" />
+  <path d="M330 410c54-41 122-56 188-48-22 22-42 49-55 81-53-3-96-9-133-33Z" fill="#ef4444" opacity="0.95" />
+  <path d="M780 409c54 41 79 95 74 155-39-16-72-27-111-28 16-49 26-87 37-127Z" fill="#ef4444" opacity="0.9" />
+  <path d="M365 586c92 55 296 63 460-1 22 57-3 121-69 149-91 38-242 41-334 7-53-20-90-56-84-155Z" fill="#f59e0b" opacity="0.2" />
+  <circle cx="600" cy="560" r="305" fill="none" stroke="#ffffff20" stroke-width="6" />
+  <circle cx="600" cy="560" r="340" fill="none" stroke="#ffffff10" stroke-width="10" />
+  <path d="M250 220c84-53 155-74 238-70" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round" opacity="0.7" />
+</svg>
